@@ -1,7 +1,13 @@
 import Image from "next/image";
+import {Button} from "@/components/ui/button";
 
 export default function Home() {
   return (
-    <div>Subscribe to Roadsidecoder</div>
+    <div>Subscribe to Roadsidecoder
+
+      <br/>
+
+      <Button>Subscribe</Button>
+    </div>
   );
 }
